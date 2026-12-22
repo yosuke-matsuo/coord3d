@@ -4,6 +4,7 @@ type: software
 title: "Coord3D"
 version: "1.0.0"
 date-released: "2026-12-23"
+doi: "10.5281/zenodo.25546290"
 authors:
   - family-names: Matsuo
     given-names: Yosuke
